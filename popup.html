@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <style>
+    body {
+      width: 400px;
+      font-family: Arial, sans-serif;
+      padding: 10px;
+      margin: 0;
+      background-color: #f4f4f6;
+    }
+    h3 { margin-top: 0; color: #333; }
+    button {
+      width: 100%;
+      background-color: #0a66c2;
+      color: white;
+      border: none;
+      padding: 10px;
+      font-weight: bold;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+    button:hover { background-color: #004182; }
+    pre {
+      background: #282c34;
+      color: #abb2bf;
+      padding: 10px;
+      border-radius: 5px;
+      max-height: 300px;
+      overflow-y: auto;
+      font-size: 11px;
+    }
+  </style>
+</head>
+<body>
+  <h3>Schopenhauerizer Scraper Data</h3>
+  <button id="scrapeBtn">Fetch Current Profile Data</button>
+  <div id="resultContainer" style="display: none;">
+    <h4>Parsed Output JSON:</h4>
+    <pre id="output">Click button to view structure...</pre>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
